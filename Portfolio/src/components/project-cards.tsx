@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import AthleticMMA from '../assets/athletic-mma.png';
 import ChatApp from '../assets/chat-app.png';
+import MMPortal from '../assets/mmp.png';
 import AuthenticationLogin from '../assets/login-form.png';
 
 interface Project {
@@ -30,14 +31,23 @@ const projects: Project[] = [
     tags: ["React", "Firebase", "Node.js"],
     link: "https://chatapp-chi-three.vercel.app/",
   },
-  {
+   {
     id: 3,
+    title: "Fake Gym Portal",
+    description: "Fake gym portal for demonstration purposes. This project showcases a responsive design and interactive features.",
+    image: MMPortal,
+    tags: ["React", "Node.js", "Tailwind CSS"],
+    link: "https://fakegymportal.vercel.app",
+  },
+  {
+    id: 4,
     title: "Authentication System",
     description: "A custom authentication solution with secure login and registration features.",
     image: AuthenticationLogin,
     tags: ["React", "Node.js", "Codeigniter"],
     link: "https://github.com/NathanielAniban/auth_w_security",
   },
+  
 ];
 
 export function ProjectCards() {
